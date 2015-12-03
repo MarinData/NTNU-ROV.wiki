@@ -1,4 +1,4 @@
-Created by Bent O. Arnesen
+
 
 # ROVs and related projects
 * Videoray
